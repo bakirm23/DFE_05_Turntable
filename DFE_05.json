@@ -302,32 +302,35 @@
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
-                "position": [-6, 40, -171]
+                "position": [-6, 40, -171],
+                "duration": 2000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -89],
                 "rotation": [0, 0, 0],
-                "delay": 1500
+                "duration": 2000,
+                "delay": 2500
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 1500
+                "duration": 2000,
+                "delay": 2500
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 1500
+                "position": [0, -38, 46],
+                "delay": 2500
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 1500
+                "position": [0, -38, -46],
+                "delay": 2500
               }
             ]
           },
@@ -341,70 +344,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 80],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, 7],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -80],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ],
             "on": {
@@ -421,70 +430,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 80],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -133],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -80],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ],
             "on": {
@@ -501,70 +516,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 145],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, 7],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -145],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ],
             "on": {
@@ -581,70 +602,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 145],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -133],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -145],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ],
             "on": {
@@ -661,70 +688,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 209],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, 7],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -209],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ],
             "on": {
@@ -741,70 +774,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 209],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -133],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -209],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ],
             "on": {
@@ -821,70 +860,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 274],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, 7],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -274],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ],
             "on": {
@@ -901,70 +946,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 274],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -133],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -274],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ],
             "on": {
@@ -981,70 +1032,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 338],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, 7],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -338],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ],
             "on": {
@@ -1061,70 +1118,76 @@
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 30],
+                "position": [0, -38, 20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -30],
+                "position": [0, -38, -20],
                 "delay": 1000
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 2000
+                "delay": 2200
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, 338],
                 "rotation": [0, 0, 0],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -133],
-                "delay": 3000
+                "duration": 3000,
+                "delay": 3400
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, -190, -171],
-                "delay": 7500
+                "duration": 3000,
+                "delay": 6600
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 10800
+                "position": [0, -38, 46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 10800
+                "position": [0, -38, -46],
+                "delay": 9800
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingY",
                 "position": [-6, 40, -171],
-                "delay": 11500
+                "duration": 3000,
+                "delay": 11000
               },
               {
                 "action": "moveAdditive",
                 "target": "PP.FloatingX",
                 "position": [0, 0, -338],
                 "rotation": [0, 0, 0],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               },
               {
                 "action": "moveTo",
                 "target": "PP.FloatingZ",
                 "position": [-120, 80, -61],
-                "delay": 14800
+                "duration": 3000,
+                "delay": 14200
               }
             ]
           }
