@@ -57,7 +57,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "5000"
+             "data":  "4700"
           },
            "event":  {
             "type": "sendEvent",
