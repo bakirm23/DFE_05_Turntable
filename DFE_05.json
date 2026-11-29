@@ -28,6 +28,7 @@
     "CT2",
     "C1",
     "C2",
+    "C3",
     "Grid",
     "Box"
   ],
@@ -708,6 +709,51 @@
           }   
         },
            "initial":  "C2_idle" 
+      }
+    },
+    {
+      "id":  "C3",
+      "type": "https://w3id.org/ontoeng/factory#Conveyor",
+      "representations": [
+        {
+          "file": "ConveyorNew_C3.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-2197, 0, 1955],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      },
+      "statechart": {
+           "id":  "C3_SC",
+           "initial":  "C3_idle",
+           "states":  {
+               "C3_idle":     {
+             "on":  {
+               "C3startF":  "C3_forward" 
+            },
+                                 "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "C3",
+               "velocity":  [0, 0, 0] 
+            } 
+          },
+               "C3_forward":  {
+             "on":  {
+               "C3stop":  "C3_idle" 
+            },
+                                 "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "C3",
+               "velocity":  [0, 0, 80] 
+            } 
+          }   
+        } 
       }
     },
     {
