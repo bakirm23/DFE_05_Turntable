@@ -278,106 +278,137 @@
       "type": "https://w3id.org/ontoeng/factory#Robot",
       "representations": [
         {
-          "file": "Pick_and_Place_Robot.glb",
+          "file": "Pick_and_Place_Robot_LongZ.glb",
           "unit": 1
         }
       ],
-      "position": [-870, 0, 0],
+      "position": [-2190, 0, 2839],
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "statechart": {
-                         "id":  "PP_SC",
-                         "initial":  "rest",
-                         "states":  {
-                             "rest":  {
-                                 "on":  {
-               "goPick":  "pick" 
-            },
-                                 "entry":  [
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingZ",
-                 "position":  [-120, 80, 0] 
-              },
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingY",
-                 "position":  [-6, -40, -171]
-              },
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger1",
-                 "position":  [0, -38, 38],
-                "delay": 1000
-              },
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger2",
-                 "position":  [0, -38, -38],
-                "delay": 1000
-              }                         
-            ]                   
+        "id": "PP_SC",
+        "initial": "PP_rest",
+        "states": {
+          "PP_rest": {
+            "on": {
+              "PP0": "PP_ready"
+            }
           },
-                             "pick":  {
-                                 "on":  {
-               "goPlace":  "place" ,
-               "goRest":  "rest" 
+          "PP_ready": {
+            "on": {
+              "PP1": "PP_cycle1"
             },
-                                 "entry":  [
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingZ",
-                 "position":  [-120, 80, 0] 
+            "entry": [
+              {
+                "action": "moveTo",
+                "target": "PP.FloatingY",
+                "position": [-6, 40, -171]
               },
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingY",
-                 "position":  [-6, -175, -171]
-              },
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger1",
-                 "position":  [0, -38, 3],
+              {
+                "action": "moveAdditive",
+                "target": "PP.FloatingX",
+                "position": [0, 0, -89],
+                "rotation": [0, 0, 0],
                 "delay": 1500
               },
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger2",
-                 "position":  [0, -38, -3],
+              {
+                "action": "moveTo",
+                "target": "PP.FloatingZ",
+                "position": [-120, 80, -61],
                 "delay": 1500
-              }       
-            ]                   
+              },
+              {
+                "action": "moveTo",
+                "target": "PP.Finger1",
+                "position": [0, -38, 38],
+                "delay": 1500
+              },
+              {
+                "action": "moveTo",
+                "target": "PP.Finger2",
+                "position": [0, -38, -38],
+                "delay": 1500
+              }
+            ]
           },
-                             "place":  {
-                                 "on":  {
-               "goRest":  "rest" 
-            },
-                                 "entry":  [
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingZ",
-                 "position":  [-120, 80, -200] 
+          "PP_cycle1": {
+            "entry": [
+              {
+                "action": "moveTo",
+                "target": "PP.FloatingY",
+                "position": [-6, 25, -171]
               },
-                        {
-                 "action":  "moveTo",
-                 "target":  "PP.FloatingY",
-                 "position":  [-6, -40, -171]
+              {
+                "action": "moveTo",
+                "target": "PP.Finger1",
+                "position": [0, -38, 30],
+                "delay": 2000
               },
-                     {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger1",
-                 "position":  [0, -38, 38],
-                "delay": 1500
+              {
+                "action": "moveTo",
+                "target": "PP.Finger2",
+                "position": [0, -38, -30],
+                "delay": 2000
               },
-                                       {
-                 "action":  "moveTo",
-                 "target":  "PP.Finger2",
-                 "position":  [0, -38, -38],
-                "delay": 1500
-              }                     
-            ]                   
-          }                 
-        }               
+              {
+                "action": "moveTo",
+                "target": "PP.FloatingY",
+                "position": [-6, 40, -171],
+                "delay": 3500
+              },
+              {
+                "action": "moveAdditive",
+                "target": "PP.FloatingX",
+                "position": [0, 0, 80],
+                "rotation": [0, 0, 0],
+                "delay": 5500
+              },
+              {
+                "action": "moveTo",
+                "target": "PP.FloatingZ",
+                "position": [-120, 80, 7],
+                "delay": 5500
+              },
+              {
+                "action": "moveTo",
+                "target": "PP.FloatingY",
+                "position": [-6, -190, -171],
+                "delay": 8000
+              },
+              {
+                "action": "moveTo",
+                "target": "PP.Finger1",
+                "position": [0, -38, 38],
+                "delay": 11000
+              },
+              {
+                "action": "moveTo",
+                "target": "PP.Finger2",
+                "position": [0, -38, -38],
+                "delay": 11000
+              },
+              {
+                "action": "moveTo",
+                "target": "PP.FloatingY",
+                "position": [-6, 40, -171],
+                "delay": 12500
+              },
+              {
+                "action": "moveAdditive",
+                "target": "PP.FloatingX",
+                "position": [0, 0, -80],
+                "rotation": [0, 0, 0],
+                "delay": 14500
+              },
+              {
+                "action": "moveTo",
+                "target": "PP.FloatingZ",
+                "position": [-120, 80, -61],
+                "delay": 14500
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -385,7 +416,7 @@
       "type": "https://w3id.org/ontoeng/factory#RobotArm",
       "representations": [
         {
-          "file": "Pick_and_Place_Robot.glb#PP_Floating_X",
+          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Floating_X",
           "unit": 1
         }
       ],
@@ -397,7 +428,7 @@
       "type": "https://w3id.org/ontoeng/factory#RobotArm",
       "representations": [
         {
-          "file": "Pick_and_Place_Robot.glb#PP_Floating_Z",
+          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Floating_Z",
           "unit": 1
         }
       ],
@@ -409,7 +440,7 @@
       "type": "https://w3id.org/ontoeng/factory#RobotArm",
       "representations": [
         {
-          "file": "Pick_and_Place_Robot.glb#PP_Floating_Y",
+          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Floating_Y",
           "unit": 1
         }
       ],
@@ -421,7 +452,7 @@
       "type": "https://w3id.org/ontoeng/factory#JawGripper",
       "representations": [
         {
-          "file": "Pick_and_Place_Robot.glb#PP_Gripper",
+          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Gripper",
           "unit": 1
         }
       ],
@@ -433,7 +464,7 @@
       "type": "https://w3id.org/ontoeng/factory#JawFinger",
       "representations": [
         {
-          "file": "Pick_and_Place_Robot.glb#PP_Finger1",
+          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Finger1",
           "unit": 1
         }
       ],
@@ -452,7 +483,7 @@
       "type": "https://w3id.org/ontoeng/factory#JawFinger",
       "representations": [
         {
-          "file": "Pick_and_Place_Robot.glb#PP_Finger2",
+          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Finger2",
           "unit": 1
         }
       ],
