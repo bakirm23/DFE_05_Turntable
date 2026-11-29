@@ -657,6 +657,57 @@
           "restitution":  0.3,
          "friction":  0.0,
          "MotionType":  "ANIMATED"
+      },
+      "statechart": {
+           "id":  "C2_SC",
+           "context":  {
+          
+        },
+           "states":  {
+               "C2_forward":  {
+                   "id":  "C2_forward",
+                   "meta":  {
+               "type":  "https://w3id.org/ontoeng/osph#ProductSimpleState" 
+            },
+                   "on":  {
+               "C2stop":  [
+                 {
+                   "target":  "#C2_idle" 
+                } 
+              ] 
+            },
+                   "entry":  [
+               {
+                 "type":  "ActionSurfaceVelocity",
+                 "target":  "C2",
+                 "velocity":  [0, 0, 80] 
+              } 
+            ],
+                   "type":  "atomic"     
+          },
+               "C2_idle":  {
+                   "id":  "C2_idle",
+                   "meta":  {
+               "type":  "https://w3id.org/ontoeng/osph#ProductSimpleState" 
+            },
+                   "on":  {
+               "C2startF":  [
+                 {
+                   "target":  "#C2_forward" 
+                } 
+              ] 
+            },
+                   "entry":  [
+               {
+                 "type":  "ActionSurfaceVelocity",
+                 "target":  "C2",
+                 "velocity":  [0, 0, 0] 
+              } 
+            ],
+                   "type":  "atomic"     
+          }   
+        },
+           "initial":  "C2_idle" 
       }
     },
     {
