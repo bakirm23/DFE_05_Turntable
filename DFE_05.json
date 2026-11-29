@@ -25,6 +25,7 @@
     "PP.Finger1",
     "PP.Finger2",
     "CT1",
+    "C1",
     "Grid",
     "Box"
   ],
@@ -522,6 +523,51 @@
                "action":  "surfaceVelocity",
                "target":  "CT1",
                "velocity":  [-80, 0, 0] 
+            } 
+          }   
+        } 
+      }
+    },
+    {
+      "id":  "C1",
+      "type": "https://w3id.org/ontoeng/factory#Conveyor",
+      "representations": [
+        {
+          "file": "ConveyorNew_C1.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-1154, 0, -1193],
+      "rotation": [0, -1.5708, 0],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      },
+      "statechart": {
+           "id":  "C1_SC",
+           "initial":  "idle",
+           "states":  {
+               "idle":     {
+             "on":  {
+               "C1startF":  "forward" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "C1",
+               "velocity":  [0, 0, 0] 
+            } 
+          },
+               "forward":  {
+             "on":  {
+               "C1stop":  "idle" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "C1",
+               "velocity":  [0, 0, 80] 
             } 
           }   
         } 
