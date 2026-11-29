@@ -32,800 +32,944 @@
     "Grid",
     "Box"
   ],
-   "assets":  [
-    {
-      "id":  "building",
-      "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcBuilding"
+   "assets":  [{
+    "id":  "building",
+    "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcBuilding"
+  },
+  {
+    "id":  "B1",
+    "type": "https://w3id.org/ontoeng/factory#Conveyor",
+    "representations": [
+      {
+        "file": "ConveyorNew.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 0, 0],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  0,
+        "restitution":  0.3,
+       "friction":  0.0,
+       "MotionType":  "ANIMATED"
     },
-    {
-      "id":  "B1",
-      "type": "https://w3id.org/ontoeng/factory#Conveyor",
-      "representations": [
-        {
-          "file": "ConveyorNew.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 0, 0],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
-      },
-      "statechart": {
-                         "id":  "B1_SC",
-                         "initial":  "idle",
-                         "states":  {
-                               "idle":  {
-                                     "on":  {
-                                           "B1startF":  "forward",
-                            "B1startB":  "backward"                         
-            },
-                                     "entry":  {
-                                           "action":  "surfaceVelocity",
-                                           "target":  "B1",
-                                           "velocity":  [0, 0, 0]                         
-            }                     
+    "statechart": {
+                       "id":  "B1_SC",
+                       "initial":  "idle",
+                       "states":  {
+                             "idle":  {
+                                   "on":  {
+                                         "B1startF":  "forward",
+                          "B1startB":  "backward"                         
           },
-                               "forward":  {
-                                     "on":  {
-                                           "B1stop":  "idle"                         
-            },
-                                     "entry":  {
-                                           "action":  "surfaceVelocity",
-                                           "target":  "B1",
-                                           "velocity":  [0, 0, 80]                         
-            }                     
-          },
-                               "backward":  {
-                                     "on":  {
-                                           "B1stop":  "idle"                         
-            },
-                                     "entry":  {
-                                           "action":  "surfaceVelocity",
-                                           "target":  "B1",
-                                           "velocity":  [0, 0, -80]                         
-            }                     
-          }                 
-        }             
-      }
-    },
-    {
-      "id":  "part_01",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, -900],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.95
-      }
-    },
-    {
-      "id":  "part_02",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, -700],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.95
-      }
-    },
-    {
-      "id":  "part_03",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, -500],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.95
-      }
-    },
-    {
-      "id":  "part_04",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, -300],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.96
-      }
-    },
-    {
-      "id":  "part_05",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, -100],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.97
-      }
-    },
-    {
-      "id":  "part_06",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, 100],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.98
-      }
-    },
-    {
-      "id":  "part_07",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, 300],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.99
-      }
-    },
-    {
-      "id":  "part_08",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, 500],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.100
-      }
-    },
-    {
-      "id":  "part_09",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, 700],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.101
-      }
-    },
-    {
-      "id":  "part_10",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Part.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 230, 900],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  1,
-         "restitution":  0.1,
-         "friction":  0.95
-      }
-    },
-    {
-      "id":  "PP",
-      "type": "https://w3id.org/ontoeng/factory#Robot",
-      "representations": [
-        {
-          "file": "Pick_and_Place_Robot_LongZ.glb",
-          "unit": 1
-        }
-      ],
-      "position": [-2190, 0, 2839],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "statechart": {
-        "id": "PP_SC",
-        "initial": "PP_rest",
-        "states": {
-          "PP_rest": {
-            "on": {
-              "PP0": "PP_ready"
-            }
-          },
-          "PP_ready": {
-            "on": {
-              "PP1": "PP_cycle1"
-            },
-            "entry": [
-              {
-                "action": "moveTo",
-                "target": "PP.FloatingY",
-                "position": [-6, 40, -171]
-              },
-              {
-                "action": "moveAdditive",
-                "target": "PP.FloatingX",
-                "position": [0, 0, -89],
-                "rotation": [0, 0, 0],
-                "delay": 1500
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.FloatingZ",
-                "position": [-120, 80, -61],
-                "delay": 1500
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 1500
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 1500
-              }
-            ]
-          },
-          "PP_cycle1": {
-            "entry": [
-              {
-                "action": "moveTo",
-                "target": "PP.FloatingY",
-                "position": [-6, 25, -171]
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.Finger1",
-                "position": [0, -38, 30],
-                "delay": 2000
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.Finger2",
-                "position": [0, -38, -30],
-                "delay": 2000
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.FloatingY",
-                "position": [-6, 40, -171],
-                "delay": 3500
-              },
-              {
-                "action": "moveAdditive",
-                "target": "PP.FloatingX",
-                "position": [0, 0, 80],
-                "rotation": [0, 0, 0],
-                "delay": 5500
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.FloatingZ",
-                "position": [-120, 80, 7],
-                "delay": 5500
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.FloatingY",
-                "position": [-6, -190, -171],
-                "delay": 8000
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.Finger1",
-                "position": [0, -38, 38],
-                "delay": 11000
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.Finger2",
-                "position": [0, -38, -38],
-                "delay": 11000
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.FloatingY",
-                "position": [-6, 40, -171],
-                "delay": 12500
-              },
-              {
-                "action": "moveAdditive",
-                "target": "PP.FloatingX",
-                "position": [0, 0, -80],
-                "rotation": [0, 0, 0],
-                "delay": 14500
-              },
-              {
-                "action": "moveTo",
-                "target": "PP.FloatingZ",
-                "position": [-120, 80, -61],
-                "delay": 14500
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id":  "PP.FloatingX",
-      "type": "https://w3id.org/ontoeng/factory#RobotArm",
-      "representations": [
-        {
-          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Floating_X",
-          "unit": 1
-        }
-      ],
-      "placementRelTo": "PP",
-      "parentObject": "PP"
-    },
-    {
-      "id":  "PP.FloatingZ",
-      "type": "https://w3id.org/ontoeng/factory#RobotArm",
-      "representations": [
-        {
-          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Floating_Z",
-          "unit": 1
-        }
-      ],
-      "placementRelTo": "PP.FloatingX",
-      "parentObject": "PP.FloatingX"
-    },
-    {
-      "id":  "PP.FloatingY",
-      "type": "https://w3id.org/ontoeng/factory#RobotArm",
-      "representations": [
-        {
-          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Floating_Y",
-          "unit": 1
-        }
-      ],
-      "placementRelTo": "PP.FloatingZ",
-      "parentObject": "PP.FloatingZ"
-    },
-    {
-      "id":  "PP.Gripper",
-      "type": "https://w3id.org/ontoeng/factory#JawGripper",
-      "representations": [
-        {
-          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Gripper",
-          "unit": 1
-        }
-      ],
-      "placementRelTo": "PP.FloatingY",
-      "parentObject": "PP.FloatingY"
-    },
-    {
-      "id":  "PP.Finger1",
-      "type": "https://w3id.org/ontoeng/factory#JawFinger",
-      "representations": [
-        {
-          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Finger1",
-          "unit": 1
-        }
-      ],
-      "placementRelTo": "PP.Gripper",
-      "parentObject": "PP.Gripper",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.0,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED",
-         "isTrigger":  true
-      }
-    },
-    {
-      "id":  "PP.Finger2",
-      "type": "https://w3id.org/ontoeng/factory#JawFinger",
-      "representations": [
-        {
-          "file": "Pick_and_Place_Robot_LongZ.glb#PP_Finger2",
-          "unit": 1
-        }
-      ],
-      "placementRelTo": "PP.Gripper",
-      "parentObject": "PP.Gripper",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.0,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED",
-         "isTrigger":  true
-      }
-    },
-    {
-      "id":  "CT1",
-      "type": "https://w3id.org/ontoeng/factory#Conveyor",
-      "representations": [
-        {
-          "file": "crossTransfer_ext.glb",
-          "unit": 0.01
-        }
-      ],
-      "position": [0, 233, -1198],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
-      },
-      "statechart": {
-           "id":  "CT1_SC",
-           "initial":  "idle",
-           "states":  {
-               "idle":     {
-             "on":  {
-               "CT1in":  "receive" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "CT1",
-               "velocity":  [0, 0, 0] 
-            } 
-          },
-               "receive":  {
-             "on":  {
-               "CT1stop":  "hold" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "CT1",
-               "velocity":  [0, 0, -80] 
-            } 
-          },
-               "hold":     {
-             "on":  {
-               "CT1out":  "send" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "CT1",
-               "velocity":  [0, 0, 0] 
-            } 
-          },
-               "send":     {
-             "on":  {
-               "CT1stop":  "hold" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "CT1",
-               "velocity":  [-80, 0, 0] 
-            } 
-          }   
-        } 
-      }
-    },
-    {
-      "id":  "CT2",
-      "type": "https://w3id.org/ontoeng/factory#Conveyor",
-      "representations": [
-        {
-          "file": "crossTransfer_ext.glb",
-          "unit": 0.01
-        }
-      ],
-      "position": [-2202, 233, -1198],
-      "rotation": [0, 1.5708, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
-      },
-      "statechart": {
-           "id":  "CT2_SC",
-           "initial":  "idle",
-           "states":  {
-               "idle":     {
-             "on":  {
-               "CT2in":  "receive" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "CT2",
-               "velocity":  [0, 0, 0] 
-            } 
-          },
-               "receive":  {
-             "on":  {
-               "CT2stop":  "hold" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "CT2",
-               "velocity":  [0, 0, -80] 
-            } 
-          },
-               "hold":     {
-             "on":  {
-               "CT2out":  "send" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "CT2",
-               "velocity":  [0, 0, 0] 
-            } 
-          },
-               "send":     {
-             "on":  {
-               "CT2stop":  "hold" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "CT2",
-               "velocity":  [-80, 0, 0] 
-            } 
-          }   
-        } 
-      }
-    },
-    {
-      "id":  "C1",
-      "type": "https://w3id.org/ontoeng/factory#Conveyor",
-      "representations": [
-        {
-          "file": "ConveyorNew_C1.glb",
-          "unit": 1
-        }
-      ],
-      "position": [-1154, 0, -1193],
-      "rotation": [0, -1.5708, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
-      },
-      "statechart": {
-           "id":  "C1_SC",
-           "initial":  "idle",
-           "states":  {
-               "idle":     {
-             "on":  {
-               "C1startF":  "forward" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "C1",
-               "velocity":  [0, 0, 0] 
-            } 
-          },
-               "forward":  {
-             "on":  {
-               "C1stop":  "idle" 
-            },
-                              "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "C1",
-               "velocity":  [0, 0, 80] 
-            } 
-          }   
-        } 
-      }
-    },
-    {
-      "id":  "C2",
-      "type": "https://w3id.org/ontoeng/factory#Conveyor",
-      "representations": [
-        {
-          "file": "ConveyorNew.glb",
-          "unit": 1
-        }
-      ],
-      "position": [-2197, 0, -46],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
-      },
-      "statechart": {
-           "id":  "C2_SC",
-           "context":  {
-          
+                                   "entry":  {
+                                         "action":  "surfaceVelocity",
+                                         "target":  "B1",
+                                         "velocity":  [0, 0, 0]                         
+          }                     
         },
-           "states":  {
-               "C2_forward":  {
-                   "id":  "C2_forward",
-                   "meta":  {
-               "type":  "https://w3id.org/ontoeng/osph#ProductSimpleState" 
-            },
-                   "on":  {
-               "C2stop":  [
-                 {
-                   "target":  "#C2_idle" 
-                } 
-              ] 
-            },
-                   "entry":  [
-               {
-                 "type":  "ActionSurfaceVelocity",
-                 "target":  "C2",
-                 "velocity":  [0, 0, 80] 
-              } 
-            ],
-                   "type":  "atomic"     
+                             "forward":  {
+                                   "on":  {
+                                         "B1stop":  "idle"                         
           },
-               "C2_idle":  {
-                   "id":  "C2_idle",
-                   "meta":  {
-               "type":  "https://w3id.org/ontoeng/osph#ProductSimpleState" 
-            },
-                   "on":  {
-               "C2startF":  [
-                 {
-                   "target":  "#C2_forward" 
-                } 
-              ] 
-            },
-                   "entry":  [
-               {
-                 "type":  "ActionSurfaceVelocity",
-                 "target":  "C2",
-                 "velocity":  [0, 0, 0] 
-              } 
-            ],
-                   "type":  "atomic"     
-          }   
+                                   "entry":  {
+                                         "action":  "surfaceVelocity",
+                                         "target":  "B1",
+                                         "velocity":  [0, 0, 80]                         
+          }                     
         },
-           "initial":  "C2_idle" 
-      }
-    },
-    {
-      "id":  "C3",
-      "type": "https://w3id.org/ontoeng/factory#Conveyor",
-      "representations": [
-        {
-          "file": "ConveyorNew_C3.glb",
-          "unit": 1
-        }
-      ],
-      "position": [-2197, 0, 1955],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
-      },
-      "statechart": {
-           "id":  "C3_SC",
-           "initial":  "C3_idle",
-           "states":  {
-               "C3_idle":     {
-             "on":  {
-               "C3startF":  "C3_forward" 
-            },
-                                 "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "C3",
-               "velocity":  [0, 0, 0] 
-            } 
+                             "backward":  {
+                                   "on":  {
+                                         "B1stop":  "idle"                         
           },
-               "C3_forward":  {
-             "on":  {
-               "C3stop":  "C3_idle" 
-            },
-                                 "entry":  {
-               "action":  "surfaceVelocity",
-               "target":  "C3",
-               "velocity":  [0, 0, 80] 
-            } 
-          }   
-        } 
-      }
-    },
-    {
-      "id":  "Grid",
-      "descr": "5",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Grid.glb",
-          "unit": 1
-        }
-      ],
-      "position": [0, 540, 1100],
-      "rotation": [0, -1.5707963267949, -1.5707963267949],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
-      }
-    },
-    {
-      "id":  "Box",
-      "descr": "5",
-      "type": "https://w3id.org/ontoeng/factory#Artifact",
-      "representations": [
-        {
-          "file": "Box_large.glb",
-          "unit": 1
-        }
-      ],
-      "position": [-2200, 0, 3000],
-      "rotation": [0, 0, 0],
-      "placementRelTo": "building",
-      "properties": {
-        "mass":  0,
-          "restitution":  0.3,
-         "friction":  0.0,
-         "MotionType":  "ANIMATED"
-      }
+                                   "entry":  {
+                                         "action":  "surfaceVelocity",
+                                         "target":  "B1",
+                                         "velocity":  [0, 0, -80]                         
+          }                     
+        }                 
+      }             
     }
-  ]
-}
+  },
+  {
+    "id":  "part_01",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, -900],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.95
+    }
+  },
+  {
+    "id":  "part_02",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, -700],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.95
+    }
+  },
+  {
+    "id":  "part_03",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, -500],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.95
+    }
+  },
+  {
+    "id":  "part_04",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, -300],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.96
+    }
+  },
+  {
+    "id":  "part_05",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, -100],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.97
+    }
+  },
+  {
+    "id":  "part_06",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, 100],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.98
+    }
+  },
+  {
+    "id":  "part_07",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, 300],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.99
+    }
+  },
+  {
+    "id":  "part_08",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, 500],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.100
+    }
+  },
+  {
+    "id":  "part_09",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, 700],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.101
+    }
+  },
+  {
+    "id":  "part_10",
+    "type": "https://w3id.org/ontoeng/factory#Artifact",
+    "representations": [
+      {
+        "file": "Part.glb",
+        "unit": 1
+      }
+    ],
+    "position": [0, 230, 900],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "properties": {
+      "mass":  1,
+       "restitution":  0.1,
+       "friction":  0.95
+    }
+  },
+  {
+    "id":  "PP",
+    "type": "https://w3id.org/ontoeng/factory#Robot",
+    "representations": [
+      {
+        "file": "Pick_and_Place_Robot_LongZ.glb",
+        "unit": 1
+      }
+    ],
+    "position": [-2190, 0, 2839],
+    "rotation": [0, 0, 0],
+    "placementRelTo": "building",
+    "statechart": {
+      "id": "PP_SC",
+      "initial": "PP_rest",
+      "states": {
+        "PP_rest": {
+          "on": {
+            "PP0": "PP_ready"
+          }
+        },
+        "PP_ready": {
+          "on": {
+            "PP1": "PP_cycle1"
+          },
+          "entry": [
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 40, -171]
+            },
+            {
+              "action": "moveAdditive",
+              "target": "PP.FloatingX",
+              "position": [0, 0, -89],
+              "rotation": [0, 0, 0],
+              "delay": 1500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingZ",
+              "position": [-120, 80, -61],
+              "delay": 1500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger1",
+              "position": [0, -38, 38],
+              "delay": 1500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger2",
+              "position": [0, -38, -38],
+              "delay": 1500
+            }
+          ]
+        },
+        "PP_cycle1": {
+          "entry": [
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 25, -171]
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger1",
+              "position": [0, -38, 30],
+              "delay": 2000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger2",
+              "position": [0, -38, -30],
+              "delay": 2000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 40, -171],
+              "delay": 3500
+            },
+            {
+              "action": "moveAdditive",
+              "target": "PP.FloatingX",
+              "position": [0, 0, 80],
+              "rotation": [0, 0, 0],
+              "delay": 5500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingZ",
+              "position": [-120, 80, 7],
+              "delay": 5500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, -190, -171],
+              "delay": 8000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger1",
+              "position": [0, -38, 38],
+              "delay": 11000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger2",
+              "position": [0, -38, -38],
+              "delay": 11000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 40, -171],
+              "delay": 12500
+            },
+            {
+              "action": "moveAdditive",
+              "target": "PP.FloatingX",
+              "position": [0, 0, -80],
+              "rotation": [0, 0, 0],
+              "delay": 14500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingZ",
+              "position": [-120, 80, -61],
+              "delay": 14500
+            }
+          ],
+          "on": {
+            "PP2": "PP_cycle2"
+          }
+        },
+        "PP_cycle2": {
+          "entry": [
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 25, -171]
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger1",
+              "position": [0, -38, 30],
+              "delay": 2000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger2",
+              "position": [0, -38, -30],
+              "delay": 2000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 40, -171],
+              "delay": 3500
+            },
+            {
+              "action": "moveAdditive",
+              "target": "PP.FloatingX",
+              "position": [0, 0, 80],
+              "rotation": [0, 0, 0],
+              "delay": 5500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingZ",
+              "position": [-120, 80, -133],
+              "delay": 5500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, -190, -171],
+              "delay": 8000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger1",
+              "position": [0, -38, 38],
+              "delay": 11000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger2",
+              "position": [0, -38, -38],
+              "delay": 11000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 40, -171],
+              "delay": 12500
+            },
+            {
+              "action": "moveAdditive",
+              "target": "PP.FloatingX",
+              "position": [0, 0, -80],
+              "rotation": [0, 0, 0],
+              "delay": 14500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingZ",
+              "position": [-120, 80, -61],
+              "delay": 14500
+            }
+          ],
+          "on": {
+            "PP3": "PP_cycle3"
+          }
+        },
+        "PP_cycle3": {
+          "entry": [
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 25, -171]
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger1",
+              "position": [0, -38, 30],
+              "delay": 2000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger2",
+              "position": [0, -38, -30],
+              "delay": 2000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 40, -171],
+              "delay": 3500
+            },
+            {
+              "action": "moveAdditive",
+              "target": "PP.FloatingX",
+              "position": [0, 0, 145],
+              "rotation": [0, 0, 0],
+              "delay": 5500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingZ",
+              "position": [-120, 80, 7],
+              "delay": 5500
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, -190, -171],
+              "delay": 8000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger1",
+              "position": [0, -38, 38],
+              "delay": 11000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.Finger2",
+              "position": [0, -38, -38],
+              "delay": 11000
+            },
+            {
+              "action": "moveTo",
+              "target": "PP.FloatingY",
+              "position": [-6, 40, -171],
+              "delay": 12500
+            },
+            {
+              "action"
+            },
+            {
+              "id":  "PP.FloatingX",
+              "type": "https://w3id.org/ontoeng/factory#RobotArm",
+              "representations": [
+                {
+                  "file": "Pick_and_Place_Robot_LongZ.glb#PP_Floating_X",
+                  "unit": 1
+                }
+              ],
+              "placementRelTo": "PP",
+              "parentObject": "PP"
+            },
+            {
+              "id":  "PP.FloatingZ",
+              "type": "https://w3id.org/ontoeng/factory#RobotArm",
+              "representations": [
+                {
+                  "file": "Pick_and_Place_Robot_LongZ.glb#PP_Floating_Z",
+                  "unit": 1
+                }
+              ],
+              "placementRelTo": "PP.FloatingX",
+              "parentObject": "PP.FloatingX"
+            },
+            {
+              "id":  "PP.FloatingY",
+              "type": "https://w3id.org/ontoeng/factory#RobotArm",
+              "representations": [
+                {
+                  "file": "Pick_and_Place_Robot_LongZ.glb#PP_Floating_Y",
+                  "unit": 1
+                }
+              ],
+              "placementRelTo": "PP.FloatingZ",
+              "parentObject": "PP.FloatingZ"
+            },
+            {
+              "id":  "PP.Gripper",
+              "type": "https://w3id.org/ontoeng/factory#JawGripper",
+              "representations": [
+                {
+                  "file": "Pick_and_Place_Robot_LongZ.glb#PP_Gripper",
+                  "unit": 1
+                }
+              ],
+              "placementRelTo": "PP.FloatingY",
+              "parentObject": "PP.FloatingY"
+            },
+            {
+              "id":  "PP.Finger1",
+              "type": "https://w3id.org/ontoeng/factory#JawFinger",
+              "representations": [
+                {
+                  "file": "Pick_and_Place_Robot_LongZ.glb#PP_Finger1",
+                  "unit": 1
+                }
+              ],
+              "placementRelTo": "PP.Gripper",
+              "parentObject": "PP.Gripper",
+              "properties": {
+                "mass":  0,
+                  "restitution":  0.0,
+                 "friction":  0.0,
+                 "MotionType":  "ANIMATED",
+                 "isTrigger":  true
+              }
+            },
+            {
+              "id":  "PP.Finger2",
+              "type": "https://w3id.org/ontoeng/factory#JawFinger",
+              "representations": [
+                {
+                  "file": "Pick_and_Place_Robot_LongZ.glb#PP_Finger2",
+                  "unit": 1
+                }
+              ],
+              "placementRelTo": "PP.Gripper",
+              "parentObject": "PP.Gripper",
+              "properties": {
+                "mass":  0,
+                  "restitution":  0.0,
+                 "friction":  0.0,
+                 "MotionType":  "ANIMATED",
+                 "isTrigger":  true
+              }
+            },
+            {
+              "id":  "CT1",
+              "type": "https://w3id.org/ontoeng/factory#Conveyor",
+              "representations": [
+                {
+                  "file": "crossTransfer_ext.glb",
+                  "unit": 0.01
+                }
+              ],
+              "position": [0, 233, -1198],
+              "rotation": [0, 0, 0],
+              "placementRelTo": "building",
+              "properties": {
+                "mass":  0,
+                  "restitution":  0.3,
+                 "friction":  0.0,
+                 "MotionType":  "ANIMATED"
+              },
+              "statechart": {
+                   "id":  "CT1_SC",
+                   "initial":  "idle",
+                   "states":  {
+                       "idle":     {
+                     "on":  {
+                       "CT1in":  "receive" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "CT1",
+                       "velocity":  [0, 0, 0] 
+                    } 
+                  },
+                       "receive":  {
+                     "on":  {
+                       "CT1stop":  "hold" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "CT1",
+                       "velocity":  [0, 0, -80] 
+                    } 
+                  },
+                       "hold":     {
+                     "on":  {
+                       "CT1out":  "send" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "CT1",
+                       "velocity":  [0, 0, 0] 
+                    } 
+                  },
+                       "send":     {
+                     "on":  {
+                       "CT1in":  "receive" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "CT1",
+                       "velocity":  [-80, 0, 0] 
+                    } 
+                  }   
+                } 
+              }
+            },
+            {
+              "id":  "CT2",
+              "type": "https://w3id.org/ontoeng/factory#Conveyor",
+              "representations": [
+                {
+                  "file": "crossTransfer_ext.glb",
+                  "unit": 0.01
+                }
+              ],
+              "position": [-2202, 233, -1198],
+              "rotation": [0, 1.5708, 0],
+              "placementRelTo": "building",
+              "properties": {
+                "mass":  0,
+                  "restitution":  0.3,
+                 "friction":  0.0,
+                 "MotionType":  "ANIMATED"
+              },
+              "statechart": {
+                   "id":  "CT2_SC",
+                   "initial":  "idle",
+                   "states":  {
+                       "idle":     {
+                     "on":  {
+                       "CT2in":  "receive" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "CT2",
+                       "velocity":  [0, 0, 0] 
+                    } 
+                  },
+                       "receive":  {
+                     "on":  {
+                       "CT2stop":  "hold" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "CT2",
+                       "velocity":  [0, 0, -80] 
+                    } 
+                  },
+                       "hold":     {
+                     "on":  {
+                       "CT2out":  "send" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "CT2",
+                       "velocity":  [0, 0, 0] 
+                    } 
+                  },
+                       "send":     {
+                     "on":  {
+                       "CT2in":  "receive" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "CT2",
+                       "velocity":  [-80, 0, 0] 
+                    } 
+                  }   
+                } 
+              }
+            },
+            {
+              "id":  "C1",
+              "type": "https://w3id.org/ontoeng/factory#Conveyor",
+              "representations": [
+                {
+                  "file": "ConveyorNew_C1.glb",
+                  "unit": 1
+                }
+              ],
+              "position": [-1154, 0, -1193],
+              "rotation": [0, -1.5708, 0],
+              "placementRelTo": "building",
+              "properties": {
+                "mass":  0,
+                  "restitution":  0.3,
+                 "friction":  0.0,
+                 "MotionType":  "ANIMATED"
+              },
+              "statechart": {
+                   "id":  "C1_SC",
+                   "initial":  "idle",
+                   "states":  {
+                       "idle":     {
+                     "on":  {
+                       "C1startF":  "forward" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "C1",
+                       "velocity":  [0, 0, 0] 
+                    } 
+                  },
+                       "forward":  {
+                     "on":  {
+                       "C1stop":  "idle" 
+                    },
+                                      "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "C1",
+                       "velocity":  [0, 0, 80] 
+                    } 
+                  }   
+                } 
+              }
+            },
+            {
+              "id":  "C2",
+              "type": "https://w3id.org/ontoeng/factory#Conveyor",
+              "representations": [
+                {
+                  "file": "ConveyorNew.glb",
+                  "unit": 1
+                }
+              ],
+              "position": [-2197, 0, -46],
+              "rotation": [0, 0, 0],
+              "placementRelTo": "building",
+              "properties": {
+                "mass":  0,
+                  "restitution":  0.3,
+                 "friction":  0.0,
+                 "MotionType":  "ANIMATED"
+              },
+              "statechart": {
+                   "id":  "C2_SC",
+                   "context":  {
+                  
+                },
+                   "states":  {
+                       "C2_forward":  {
+                           "id":  "C2_forward",
+                           "meta":  {
+                       "type":  "https://w3id.org/ontoeng/osph#ProductSimpleState" 
+                    },
+                           "on":  {
+                       "C2stop":  [
+                         {
+                           "target":  "#C2_idle" 
+                        } 
+                      ] 
+                    },
+                           "entry":  [
+                       {
+                         "type":  "ActionSurfaceVelocity",
+                         "target":  "C2",
+                         "velocity":  [0, 0, 80] 
+                      } 
+                    ],
+                           "type":  "atomic"     
+                  },
+                       "C2_idle":  {
+                           "id":  "C2_idle",
+                           "meta":  {
+                       "type":  "https://w3id.org/ontoeng/osph#ProductSimpleState" 
+                    },
+                           "on":  {
+                       "C2startF":  [
+                         {
+                           "target":  "#C2_forward" 
+                        } 
+                      ] 
+                    },
+                           "entry":  [
+                       {
+                         "type":  "ActionSurfaceVelocity",
+                         "target":  "C2",
+                         "velocity":  [0, 0, 0] 
+                      } 
+                    ],
+                           "type":  "atomic"     
+                  }   
+                },
+                   "initial":  "C2_idle" 
+              }
+            },
+            {
+              "id":  "C3",
+              "type": "https://w3id.org/ontoeng/factory#Conveyor",
+              "representations": [
+                {
+                  "file": "ConveyorNew_C3.glb",
+                  "unit": 1
+                }
+              ],
+              "position": [-2197, 0, 1955],
+              "rotation": [0, 0, 0],
+              "placementRelTo": "building",
+              "properties": {
+                "mass":  0,
+                  "restitution":  0.3,
+                 "friction":  0.0,
+                 "MotionType":  "ANIMATED"
+              },
+              "statechart": {
+                   "id":  "C3_SC",
+                   "initial":  "C3_idle",
+                   "states":  {
+                       "C3_idle":     {
+                     "on":  {
+                       "C3startF":  "C3_forward" 
+                    },
+                                         "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "C3",
+                       "velocity":  [0, 0, 0] 
+                    } 
+                  },
+                       "C3_forward":  {
+                     "on":  {
+                       "C3stop":  "C3_idle" 
+                    },
+                                         "entry":  {
+                       "action":  "surfaceVelocity",
+                       "target":  "C3",
+                       "velocity":  [0, 0, 80] 
+                    } 
+                  }   
+                } 
+              }
+            },
+            {
+              "id":  "Grid",
+              "descr": "5",
+              "type": "https://w3id.org/ontoeng/factory#Artifact",
+              "representations": [
+                {
+                  "file": "Grid.glb",
+                  "unit": 1
+                }
+              ],
+              "position": [0, 540, 1100],
+              "rotation": [0, -1.5707963267949, -1.5707963267949],
+              "placementRelTo": "building",
+              "properties": {
+                "mass":  0,
+                  "restitution":  0.3,
+                 "friction":  0.0,
+                 "MotionType":  "ANIMATED"
+              }
+            },
+            {
+              "id":  "Box",
+              "descr": "5",
+              "type": "https://w3id.org/ontoeng/factory#Artifact",
+              "representations": [
+                {
+                  "file": "Box_large.glb",
+                  "unit": 1
+                }
+              ],
+              "position": [-2200, 0, 3000],
+              "rotation": [0, 0, 0],
+              "placementRelTo": "building",
+              "properties": {
+                "mass":  0,
+                  "restitution":  0.3,
+                 "friction":  0.0,
+                 "MotionType":  "ANIMATED"
+              }
+            }
+          ]
+        }
