@@ -467,7 +467,7 @@
       "type": "https://w3id.org/ontoeng/factory#Conveyor",
       "representations": [
         {
-          "file": "crossTransfer.glb",
+          "file": "crossTransfer_ext.glb",
           "unit": 0.01
         }
       ],
