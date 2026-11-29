@@ -25,7 +25,9 @@
     "PP.Finger1",
     "PP.Finger2",
     "CT1",
+    "CT2",
     "C1",
+    "C2",
     "Grid",
     "Box"
   ],
@@ -529,6 +531,71 @@
       }
     },
     {
+      "id":  "CT2",
+      "type": "https://w3id.org/ontoeng/factory#Conveyor",
+      "representations": [
+        {
+          "file": "crossTransfer_ext.glb",
+          "unit": 0.01
+        }
+      ],
+      "position": [-2202, 233, -1198],
+      "rotation": [0, 1.5708, 0],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      },
+      "statechart": {
+           "id":  "CT2_SC",
+           "initial":  "idle",
+           "states":  {
+               "idle":     {
+             "on":  {
+               "CT2in":  "receive" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "CT2",
+               "velocity":  [0, 0, 0] 
+            } 
+          },
+               "receive":  {
+             "on":  {
+               "CT2stop":  "hold" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "CT2",
+               "velocity":  [0, 0, -80] 
+            } 
+          },
+               "hold":     {
+             "on":  {
+               "CT2out":  "send" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "CT2",
+               "velocity":  [0, 0, 0] 
+            } 
+          },
+               "send":     {
+             "on":  {
+               "CT2stop":  "hold" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "CT2",
+               "velocity":  [-80, 0, 0] 
+            } 
+          }   
+        } 
+      }
+    },
+    {
       "id":  "C1",
       "type": "https://w3id.org/ontoeng/factory#Conveyor",
       "representations": [
@@ -571,6 +638,25 @@
             } 
           }   
         } 
+      }
+    },
+    {
+      "id":  "C2",
+      "type": "https://w3id.org/ontoeng/factory#Conveyor",
+      "representations": [
+        {
+          "file": "ConveyorNew.glb",
+          "unit": 1
+        }
+      ],
+      "position": [-2197, 0, -46],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "properties": {
+        "mass":  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
       }
     },
     {

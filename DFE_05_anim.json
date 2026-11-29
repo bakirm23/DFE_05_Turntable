@@ -95,6 +95,51 @@
           } 
         } 
       ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "1000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2in"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "34500"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "36500"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2out"
+          } 
+        } 
+      ] 
     }
   ],
    "sequences":  [],
