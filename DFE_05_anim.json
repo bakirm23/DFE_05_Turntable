@@ -117,7 +117,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "2625"
+             "data":  "2620"
           },
            "event":  {
             "type": "sendEvent",
@@ -132,7 +132,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "4725"
+             "data":  "4720"
           },
            "event":  {
             "type": "sendEvent",
@@ -147,7 +147,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "5725"
+             "data":  "5720"
           },
            "event":  {
             "type": "sendEvent",
@@ -162,7 +162,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "18000"
+             "data":  "21000"
           },
            "event":  {
             "type": "sendEvent",
@@ -177,7 +177,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "18000"
+             "data":  "21000"
           },
            "event":  {
             "type": "sendEvent",
@@ -192,7 +192,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "20500"
+             "data":  "23500"
           },
            "event":  {
             "type": "sendEvent",
@@ -207,7 +207,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "22600"
+             "data":  "25600"
           },
            "event":  {
             "type": "sendEvent",
@@ -222,7 +222,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "23600"
+             "data":  "26600"
           },
            "event":  {
             "type": "sendEvent",
@@ -262,36 +262,6 @@
       ] 
     },
     {
-      "id":  "B1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "35000"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "B1startB"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "35000"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1in"
-          } 
-        } 
-      ] 
-    },
-    {
       "id":  "CT2",
        "actions":  [
         {
@@ -312,67 +282,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "37500"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "B1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "39600"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "40600"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1out"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "51125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "B1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "52000"
+             "data":  "41000"
           },
            "event":  {
             "type": "sendEvent",
@@ -387,26 +297,11 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "52000"
+             "data":  "41000"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT1in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "52125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2out"
           } 
         } 
       ] 
@@ -417,26 +312,11 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "54500"
+             "data":  "43500"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "B1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "54625"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2in"
           } 
         } 
       ] 
@@ -447,7 +327,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "56600"
+             "data":  "45600"
           },
            "event":  {
             "type": "sendEvent",
@@ -462,7 +342,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "57600"
+             "data":  "46600"
           },
            "event":  {
             "type": "sendEvent",
@@ -477,11 +357,41 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "68125"
+             "data":  "54120"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT2stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "55120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "57620"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2in"
           } 
         } 
       ] 
@@ -492,7 +402,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "69000"
+             "data":  "61000"
           },
            "event":  {
             "type": "sendEvent",
@@ -507,26 +417,11 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "69000"
+             "data":  "61000"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT1in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "69125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2out"
           } 
         } 
       ] 
@@ -537,26 +432,11 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "71500"
+             "data":  "63500"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "B1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "71625"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2in"
           } 
         } 
       ] 
@@ -567,7 +447,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "73600"
+             "data":  "65600"
           },
            "event":  {
             "type": "sendEvent",
@@ -582,11 +462,101 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "74600"
+             "data":  "66600"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT1out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "74120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "75120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "77620"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2in"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "81000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B1startB"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "81000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT1in"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "83500"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B1stop"
           } 
         } 
       ] 
@@ -597,7 +567,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "83612"
+             "data":  "83610"
           },
            "event":  {
             "type": "sendEvent",
@@ -612,7 +582,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "83612"
+             "data":  "83610"
           },
            "event":  {
             "type": "sendEvent",
@@ -622,117 +592,12 @@
       ] 
     },
     {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "85125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "B1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "86000"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "B1startB"
-          } 
-        } 
-      ] 
-    },
-    {
       "id":  "CT1",
        "actions":  [
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "86000"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "86125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2out"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "B1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "88500"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "B1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "88625"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "C3",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "89112"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "C3startF"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "90600"
+             "data":  "85600"
           },
            "event":  {
             "type": "sendEvent",
@@ -747,11 +612,26 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "91600"
+             "data":  "86600"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT1out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "C3",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "86610"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "C3startF"
           } 
         } 
       ] 
@@ -762,11 +642,41 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "102125"
+             "data":  "94120"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT2stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "95120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "97620"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2in"
           } 
         } 
       ] 
@@ -777,7 +687,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "103000"
+             "data":  "101000"
           },
            "event":  {
             "type": "sendEvent",
@@ -792,26 +702,11 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "103000"
+             "data":  "101000"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT1in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "103125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2out"
           } 
         } 
       ] 
@@ -822,7 +717,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "105500"
+             "data":  "103500"
           },
            "event":  {
             "type": "sendEvent",
@@ -832,16 +727,31 @@
       ] 
     },
     {
-      "id":  "CT2",
+      "id":  "CT1",
        "actions":  [
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "105625"
+             "data":  "105600"
           },
            "event":  {
             "type": "sendEvent",
-            "data":  "CT2in"
+            "data":  "CT1stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "106600"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT1out"
           } 
         } 
       ] 
@@ -852,7 +762,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "106987"
+             "data":  "107490"
           },
            "event":  {
             "type": "sendEvent",
@@ -867,7 +777,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "106987"
+             "data":  "107490"
           },
            "event":  {
             "type": "sendEvent",
@@ -877,42 +787,12 @@
       ] 
     },
     {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "107600"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "108600"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1out"
-          } 
-        } 
-      ] 
-    },
-    {
       "id":  "C3",
        "actions":  [
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "112487"
+             "data":  "110490"
           },
            "event":  {
             "type": "sendEvent",
@@ -927,11 +807,41 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "119125"
+             "data":  "114120"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT2stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "115120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "117620"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2in"
           } 
         } 
       ] 
@@ -942,7 +852,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "120000"
+             "data":  "121000"
           },
            "event":  {
             "type": "sendEvent",
@@ -957,26 +867,11 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "120000"
+             "data":  "121000"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT1in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "120125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2out"
           } 
         } 
       ] 
@@ -987,71 +882,11 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "122500"
+             "data":  "123500"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "B1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "122625"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "C3",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "123987"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "C3stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "PP",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "123987"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "PP3"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "124600"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1stop"
           } 
         } 
       ] 
@@ -1066,6 +901,21 @@
           },
            "event":  {
             "type": "sendEvent",
+            "data":  "CT1stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "126600"
+          },
+           "event":  {
+            "type": "sendEvent",
             "data":  "CT1out"
           } 
         } 
@@ -1077,112 +927,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "129488"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "C3startF"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "136125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "B1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "137000"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "B1startB"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "137000"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "137125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2out"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "B1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "139500"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "B1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "139625"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "C3",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "140988"
+             "data":  "127490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1197,7 +942,172 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "140988"
+             "data":  "127490"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "PP3"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "C3",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "130490"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "C3startF"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "134120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "135120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "137620"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2in"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "141000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B1startB"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "141000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT1in"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "143500"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B1stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "145600"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT1stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "146600"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT1out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "C3",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "147490"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "C3stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "PP",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "147490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1207,42 +1117,12 @@
       ] 
     },
     {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "141600"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT1",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "142600"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT1out"
-          } 
-        } 
-      ] 
-    },
-    {
       "id":  "C3",
        "actions":  [
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "146488"
+             "data":  "150490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1257,11 +1137,41 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "153125"
+             "data":  "154120"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT2stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "155120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "157620"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2in"
           } 
         } 
       ] 
@@ -1272,7 +1182,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "154000"
+             "data":  "161000"
           },
            "event":  {
             "type": "sendEvent",
@@ -1287,26 +1197,11 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "154000"
+             "data":  "161000"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT1in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "154125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2out"
           } 
         } 
       ] 
@@ -1317,56 +1212,11 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "156500"
+             "data":  "163500"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "B1stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "156625"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "C3",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "157988"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "C3stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "PP",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "157988"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "PP5"
           } 
         } 
       ] 
@@ -1377,7 +1227,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "158600"
+             "data":  "165600"
           },
            "event":  {
             "type": "sendEvent",
@@ -1392,7 +1242,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "159600"
+             "data":  "166600"
           },
            "event":  {
             "type": "sendEvent",
@@ -1407,67 +1257,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "163488"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "C3startF"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "170125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2stop"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "171125"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2out"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "CT2",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "173625"
-          },
-           "event":  {
-            "type": "sendEvent",
-            "data":  "CT2in"
-          } 
-        } 
-      ] 
-    },
-    {
-      "id":  "C3",
-       "actions":  [
-        {
-          "trigger":  {
-            "type":  "timestamp",
-             "data":  "174988"
+             "data":  "167490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1482,7 +1272,172 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "174988"
+             "data":  "167490"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "PP5"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "C3",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "170490"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "C3startF"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "174120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "175120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "177620"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2in"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "181000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B1startB"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "181000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT1in"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "183500"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B1stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "185600"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT1stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "186600"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT1out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "C3",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "187490"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "C3stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "PP",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "187490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1497,7 +1452,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "180488"
+             "data":  "190490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1512,7 +1467,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "187125"
+             "data":  "194120"
           },
            "event":  {
             "type": "sendEvent",
@@ -1527,11 +1482,26 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "188125"
+             "data":  "195120"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "CT2out"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "197620"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2in"
           } 
         } 
       ] 
@@ -1542,7 +1512,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "191988"
+             "data":  "207490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1557,7 +1527,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "191988"
+             "data":  "207490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1572,11 +1542,41 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "197488"
+             "data":  "210490"
           },
            "event":  {
             "type": "sendEvent",
             "data":  "C3startF"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "214120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT2",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "215120"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "CT2out"
           } 
         } 
       ] 
@@ -1587,7 +1587,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "208988"
+             "data":  "227490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1602,7 +1602,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "208988"
+             "data":  "227490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1617,7 +1617,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "214488"
+             "data":  "230490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1632,7 +1632,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "225988"
+             "data":  "247490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1647,7 +1647,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "225988"
+             "data":  "247490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1662,7 +1662,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "231488"
+             "data":  "250490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1677,7 +1677,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "242988"
+             "data":  "267490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1692,7 +1692,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "242988"
+             "data":  "267490"
           },
            "event":  {
             "type": "sendEvent",
@@ -1707,7 +1707,7 @@
         {
           "trigger":  {
             "type":  "timestamp",
-             "data":  "248488"
+             "data":  "270490"
           },
            "event":  {
             "type": "sendEvent",
