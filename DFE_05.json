@@ -475,7 +475,7 @@
       "rotation": [0, 0, 0],
       "placementRelTo": "building",
       "properties": {
-        mass:  0,
+        "mass":  0,
           "restitution":  0.3,
          "friction":  0.0,
          "MotionType":  "ANIMATED"
@@ -486,7 +486,7 @@
            "states":  {
                "idle":     {
              "on":  {
-               "CTin":  "receive" 
+               "CT1in":  "receive" 
             },
                               "entry":  {
                "action":  "surfaceVelocity",
@@ -496,7 +496,7 @@
           },
                "receive":  {
              "on":  {
-               "CTstop":  "hold" 
+               "CT1stop":  "hold" 
             },
                               "entry":  {
                "action":  "surfaceVelocity",
@@ -506,7 +506,7 @@
           },
                "hold":     {
              "on":  {
-               "CTout":  "send" 
+               "CT1out":  "send" 
             },
                               "entry":  {
                "action":  "surfaceVelocity",
@@ -516,7 +516,7 @@
           },
                "send":     {
              "on":  {
-               "CTstop":  "hold" 
+               "CT1stop":  "hold" 
             },
                               "entry":  {
                "action":  "surfaceVelocity",
