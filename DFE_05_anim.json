@@ -16,7 +16,67 @@
           },
            "event":  {
             "type": "sendEvent",
-            "data":  "B1startF"
+            "data":  "B1startB"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "1000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "Ctin"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "B1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "4000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "B1stop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "5000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "Ctstop"
+          } 
+        } 
+      ] 
+    },
+    {
+      "id":  "CT1",
+       "actions":  [
+        {
+          "trigger":  {
+            "type":  "timestamp",
+             "data":  "7000"
+          },
+           "event":  {
+            "type": "sendEvent",
+            "data":  "Ctout"
           } 
         } 
       ] 

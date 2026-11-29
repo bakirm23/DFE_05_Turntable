@@ -24,6 +24,7 @@
     "PP.Gripper",
     "PP.Finger1",
     "PP.Finger2",
+    "CT1",
     "Grid",
     "Box"
   ],
@@ -459,6 +460,71 @@
          "friction":  0.0,
          "MotionType":  "ANIMATED",
          "isTrigger":  true
+      }
+    },
+    {
+      "id":  "CT1",
+      "type": "https://w3id.org/ontoeng/factory#Conveyor",
+      "representations": [
+        {
+          "file": "crossTransfer.glb",
+          "unit": 0.01
+        }
+      ],
+      "position": [0, 233, -1220],
+      "rotation": [0, 0, 0],
+      "placementRelTo": "building",
+      "properties": {
+        mass:  0,
+          "restitution":  0.3,
+         "friction":  0.0,
+         "MotionType":  "ANIMATED"
+      },
+      "statechart": {
+           "id":  "CT1_SC",
+           "initial":  "idle",
+           "states":  {
+               "idle":     {
+             "on":  {
+               "CTin":  "receive" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "CT1",
+               "velocity":  [0, 0, 0] 
+            } 
+          },
+               "receive":  {
+             "on":  {
+               "CTstop":  "hold" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "CT1",
+               "velocity":  [0, 0, -80] 
+            } 
+          },
+               "hold":     {
+             "on":  {
+               "CTout":  "send" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "CT1",
+               "velocity":  [0, 0, 0] 
+            } 
+          },
+               "send":     {
+             "on":  {
+               "CTstop":  "hold" 
+            },
+                              "entry":  {
+               "action":  "surfaceVelocity",
+               "target":  "CT1",
+               "velocity":  [-80, 0, 0] 
+            } 
+          }   
+        } 
       }
     },
     {
